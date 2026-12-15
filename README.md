@@ -2,7 +2,7 @@
 
 IT technician student from Poland. I build games in **C# / Godot** and web apps in **JavaScript / React**, and I'm a **Certified IPC Specialist** in electronics rework and repair, with additional training in BGA rework and cybersecurity.
 
-[Portfolio](https://wojewnik.eu) · [LinkedIn](https://www.linkedin.com/in/micha%C5%82-wojewnik-759baa35b/) · [Email](mailto:wojewnikmichal@gmail.com)
+[Portfolio](https://wojewnik.pl) · [Websites for businesses](https://wojewnik.eu) · [LinkedIn](https://www.linkedin.com/in/micha%C5%82-wojewnik-759baa35b/) · [Email](mailto:wojewnikmichal@gmail.com)
 
 ## Projects
 
