@@ -13,7 +13,7 @@ IT technician student from Poland. I build games in **C# / Godot** and web apps 
 | **[React To-Do List](https://github.com/LONTEM2/React-To-Do-List)** | Task list that persists in the browser | React 19, Vite |
 | **[Paragon](https://github.com/LONTEM2/project-paragon)** | Shopping receipt with automatic totals | Vanilla JavaScript |
 
-More mini-games and tools, including a logic gate simulator and a resistor colour decoder, are on [my portfolio](https://wojewnik.eu).
+More mini-games and tools, including a logic gate simulator and a resistor colour decoder, are on [wojewnik.pl](https://wojewnik.pl).
 
 ## Skills
 
